@@ -1,0 +1,8 @@
+{
+  "name": "hot-news",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "bun build source/index.ts --outfile app.js --target node"
+  }
+}
